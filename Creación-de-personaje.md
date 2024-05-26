@@ -200,3 +200,22 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 - Francotirar | Activable/Estancia de Batalla | -40% Reacción. Permite elegir el punto de impacto de los disparos. Cada tiro consume 6 Disparos -1 por Rango de esta Habilidad.
 - Paciencia | Activable/Utilitaria | EL usuario obtiene +1 Disparo por cada Ronda que lleve activo en combate. Esta Habilidad se puede usar una vez por día por Rango de la habilidad.
 
+
+### Mago
+- Atributo Favorecido:  MAG
+- Dados de Crecimiento
+	- Vida: 1d6
+	- Aguante: 1d8
+	- Magia: 1d20
+	- Vínculo: 1d4 
+#### Especializaciones
+- Académico: Reduce en 50% el tiempo requerido para aprender Hechizos a través de Libros.
+- Iniciado: Obtiene 2 Hechizos adicionales durante la creación de personaje. Subir de nivel sus Hechizos reduce su costo a 3 EXP por Nivel Actual por Categoría.
+- Linaje: Subir de nivel sus Habilidades Mágicas tiene un costo reducido en 1 EXP por nivel Actual. Recuperan Magia al inicio de cada Ronda iguala a 1d12 multiplicado por su Rango de MAG.
+- Elementalista: +25% de SUE% para aplicar efectos adicionales en Hechizos Elementales. Los efectos elementales que los afecten reducen su duración en 50%.
+#### Habilidades
+- Sintonía | Activable/Mágica | Permite recuperar Magia igual a 1d20 multiplicado por el Rango de esta habilidad.
+- Encantamiento | Activable/Mágica/Continua | Permite controlar, al costo de 10 Magia por Ronda/Minuto, objetos inanimados. El límite de objetos está basado en el peso total, teniendo un máximo de peso igual a 1 kg por Cada Rango de esta habilidad multiplicado por su Nivel de MAG.
+- Explosión Mágica | Activable/Mágica/Acción Principal | El usuario hace reverberar la magia a su alrededor, causando daño a los objetivos en un radio igual a 1 m por cada Nivel de MAG (puede ser reducido a voluntad). El daño es igual a 1d4 multiplicado por el Rango de esta habilidad y el Rango de MAG.
+- Transmisión |Activable/Mágica/Efecto Continuo |  El usuario puede establecer conexión con 1 o más aliados. Al quedar establecida esta conexión, el usuario puede tomar Magia de sus compañeros o proporcionarles de su propia Magia. El límite de transmisión de Magia por Ronda es igual a 1d6 por cada Rango de esta habilidad, multiplicado(s) por su Rango de Carisma.
+- Conjuración Poderosa | Activable/Mágica/Estancia de Batalla| Durante esta estancia, el usuario tiene un bonificador de +5% de ímpetu y Probabilidad de efecto Elemental.
