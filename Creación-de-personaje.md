@@ -3,7 +3,7 @@ En esta página encontrarás todo lo necesario para llenar tu hoja de personaje,
 
 Comencemos
 <details>
-## <summary> Raza </summary>
+<summary><h2>Raza<h2></summary>
 Podrás escoger 1 de las siguientes:
 
 ### Libitaru
