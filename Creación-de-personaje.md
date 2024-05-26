@@ -2,8 +2,8 @@
 En esta página encontrarás todo lo necesario para llenar tu hoja de personaje, los Links de algunas secciones te llevarán a datos más especializados, pero en general la información contenida en esta página busca proveer una sola locación para el inicio.
 
 Comencemos
-
-## Raza
+<details>
+<summary>## Raza</summary>
 Podrás escoger 1 de las siguientes:
 
 ### Libitaru
@@ -58,6 +58,7 @@ Podrás escoger 1 de las siguientes:
 - Descripción General: 
 - Ventajas Raciales:  
 [Volver arriba](https://github.com/DeuzeksMcKinna/Lemcyclopedia/wiki/Creación-de-personaje#primeros-pasos)
+</details>
 ## Empleo
 
 ## Clase
