@@ -1,6 +1,6 @@
 ## Raza
 
-https://github.com/DeuzeksMcKinna/Lemcyclopedia/wiki/1.1-Raza[Raza]
+[[Raza]]
 
 ## Clase
 
