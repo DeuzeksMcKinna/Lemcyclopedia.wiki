@@ -57,7 +57,7 @@ Podrás escoger 1 de las siguientes:
 - Rango de Peso: 
 - Descripción General: 
 - Ventajas Raciales:  
-
+[Volver arriba](https://github.com/DeuzeksMcKinna/Lemcyclopedia/wiki/Creación-de-personaje#primeros-pasos)
 ## Empleo
 
 ## Clase
