@@ -75,6 +75,7 @@ Libitaru</h2></summary>
 <details>
   <summary>
 <h1>Empleo</h1></summary>
+
 Después de seleccionar tu Raza, selecciona el Empleo que tu personaje realizaba antes de comenzar a ser Aventurero.
 - Soldado: +2 Iniciativa. Reduce los daños recibidos a Vida o Aguante en 1 por cada Rango de RAP.
 - Mercenario: Tiene primera prioridad en turnos simultáneos. Sus ataques Cuerpo a Cuerpo tienen una base adicional de 1 Rango de DES.
