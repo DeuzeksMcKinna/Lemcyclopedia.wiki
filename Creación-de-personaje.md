@@ -218,4 +218,81 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 - Encantamiento | Activable/Mágica/Continua | Permite controlar, al costo de 10 Magia por Ronda/Minuto, objetos inanimados. El límite de objetos está basado en el peso total, teniendo un máximo de peso igual a 1 kg por Cada Rango de esta habilidad multiplicado por su Nivel de MAG.
 - Explosión Mágica | Activable/Mágica/Acción Principal | El usuario hace reverberar la magia a su alrededor, causando daño a los objetivos en un radio igual a 1 m por cada Nivel de MAG (puede ser reducido a voluntad). El daño es igual a 1d4 multiplicado por el Rango de esta habilidad y el Rango de MAG.
 - Transmisión |Activable/Mágica/Efecto Continuo |  El usuario puede establecer conexión con 1 o más aliados. Al quedar establecida esta conexión, el usuario puede tomar Magia de sus compañeros o proporcionarles de su propia Magia. El límite de transmisión de Magia por Ronda es igual a 1d6 por cada Rango de esta habilidad, multiplicado(s) por su Rango de Carisma.
-- Conjuración Poderosa | Activable/Mágica/Estancia de Batalla| Durante esta estancia, el usuario tiene un bonificador de +5% de ímpetu y Probabilidad de efecto Elemental.
+- Conjuración Poderosa | Activable/Mágica/Estancia de Batalla| Durante esta estancia, el usuario tiene un bonificador de +5% de ímpetu y Probabilidad de efecto Elemental. Adicionalmente el costo para conjurar Hechizos se reduce en 1 por Categoría del Hechizo por Rango de esta habilidad.
+- Distorsión | Activable/Mágica/Utilitaria | Al seleccionar un objeto (tamaño Mediano como máximo) que no se encuentre equipado, obliga al objeto a realizar una tirada de CON% con un penalizador de -5% por cada Rango de esta habilidad, si la tirada falla, el objeto será destruido.
+### Clérigo
+ - Atributo Favorecido:  MEN
+- Dados de Crecimiento
+	- Vida: 1d8
+	- Aguante: 1d6
+	- Magia: 1d4
+	- Vínculo: 1d20
+#### Especializaciones
+- Devoto: Su equipo de inicio incluye un Talismán de su Heraldo Patrón. Los bonos virtuales de Afinidad Mística que posean cuentan como porcentaje propio.
+- Mártir: Una vez por Batalla/Hora por cada Rango de Mente, pueden gastar X Vida para regenerar Vínculo igual a la cantidad de Vida multiplicada por su Rango de Mente. En batalla , esto es una Acción Libre. Pueden realizar un gasto de 1 Vida permanente para recuperar todo su Vínculo.
+- Monje: Obtienen una Habilidad de tipo Arte Marcial (Excepto El Arte de la Espada) al crear el Personaje. Cuentan con un 1 Táctica Adicional por Ronda.
+- Misionero: Su equipo de inicio incluye una Carreta de Caballos y 10+1d10 Monedas de Oro. Tienen prioridad para pedir Audiencias con los líderes de Asentamientos donde su Patrón/Dominio sea adorado.
+Los Clérigos cuentan con una segunda Especialización basada en el Dominio Divino al que rinden culto.
+- Sacerdote Elemental
+- Vicario del Cambio
+- Profeta del Caos
+- Monje de la Realidad
+#### Habilidades
+- Rituales Templarios | Activable/Mística/Utilitaria | Permite al clérigo invocar la ayuda de su patrón, brindándole a su grupo y a sí mismo los siguientes bonos virtuales durante 1d4 Rondas: +1 Sub-Acción, +10% Reacción, +1 Iniciativa por cada Rango de esta habilidad.
+- Clarividencia | Activable/Mística/Utilitaria | Fuera de batalla puede utilizarse para recibir una premonición de los próximos minutos, el nivel de detalle se basará en el Rango de esta habilidad y de la discreción del Narrador. En batalla puede usarse al inicio de la ronda para obtener +2% Evasión por Rango de la habilidad por el resto de la ronda.
+- Diplomacia | Pasiva/Mística/Utilitaria | La guía divina exalta la capacidad de conocer y ejecutar rituales sociales. Esta habilidad proporciona un bono virtual pasivo de +1 CAR por Rango.
+- Salmos | Activable/Mística/Utilitaria | Activar esta habilidad al inicio de la Ronda causa que todos los efectos de Rezos, Pociones, Hechizos, etc. que determinen su duración en Rondas por dados tengan el máximo posible de duración. A partir del Rango 2, cada Rango de esta habilidad añade 1 a la duración total de estos efectos.
+### Bribón
+- Atributo Favorecido:  CAR
+- Dados de Crecimiento
+	- Vida: 1d8
+	- Aguante: 1d10
+	- Magia: 1d12
+	- Vínculo: 1d6
+#### Especializaciones
+- Bardo: Utilizando una tirada de CAR y una Sub-Acción, pueden distraer o confundir a un oponente causando que su siguiente ataque enfoque a un objetivo diferente.
+- Ladrón: Pueden utilizar la habilidad de "Robar" en batalla para robar objetos equipados. Una tirada de CAR con 1 Dificultad Adicional exitosa impide que el oponente se percate.
+- Gitano: Todas sus habilidades de distracción generan 50% adicional de efecto o duran 50% más, dependiendo de las reglas de la Habilidad o de la decisión del jugador.
+- Matón: Utilizando una tirada de CAR y una Sub-Acción, pueden causar que un oponente enfoque su siguiente ataque en el Personaje. Tienen un bono de +1 Iniciativa por cada aliado que tengan en combate.
+#### Habilidades
+- Robar | Activable/Utilitaria | Fuera de batalla permite revisar los objetos equipados de un objetivo. Si el usuario decide tomar un objeto, el objetivo puede realizar una tirada de MEN con un penalizador de -3 y -1 adicional por cada Rango de la habilidad, si la tirada falla, el objetivo no se percata de lo sucedido.
+- Amedrentar | Activable/Utilitaria/Efecto Continuo | Fuera de batalla, permite amedrentar objetivos con efectos interpretativos designados por el usuario, si el objetivo desea resistirse, deberá realizar una tirada de VOL con un penalizador de  -1 por Rango de esta habilidad. Dentro de batalla, los oponentes en combate tendrán un penalizador de -1 Iniciativa y -10% de Ímpetu en contra del usuario.
+- Prestidigitación/Escapismo | Activable/Mágica/Utilitaria | Proporciona todos los conocimientos necesarios para el uso de nudos y juegos de manos, con un toquecito de *je ne sais quoi*. El usuario puede escoger un Atributo al cual engañar/aturdir/complicar con esta habilidad (A discreción del Narrador), este Atributo recibirá un penalizador de -2 por cada Rango de esta habilidad.
+- Combate Bribón | Activable/Acción Defensiva/Ataque | Cada rango de esta habilidad permite realizar una de las siguientes acciones:
+	1.  Bofetada Ensañada | Ataque | Un ataque desarmado con punto de impacto 1.
+	2. Cabezazo defensivo | Acción Evasiva | Un ataque desarmado con base de daño igual a 2 veces Rango de CON.
+	3. Patada Baja | Acción Defensiva | Un ataque desarmado de patada, el oponente debe realizar una tirada de CON, si esta falla, perderá el resto de los ataques de esta Ronda.
+	4. Cabezazo | Ataque | Un ataque desarmado con punto de impacto 1 y base de daño igual a 2 veces Rango de CON.
+- Pelear Sucio | Activable/Ataque/Utilitaria | Cada rango de esta habilidad permite realizar una de las siguientes acciones:
+	1. Tierra a los ojos | Sub-Acción | El usuario sopla tierra a los ojos del objetivo, brindándole un penalizador igual a -3 en DES y PRE durante 1d4 Rondas.
+	2. Hacerse el muerto | Sub-Acción | El usuario pretende morir, los objetivos que deseen investigar si el usuario está realmente muerto deberán superar una tirada de MEN con un penalizador de -3.
+	3. Tierra a los ojos + | Sub-Acción | El objetivo afectado debe, como Acción Principal, realizar una tirada de DES para remover la tierra exitosamente.
+	4. Hacerse el muerto + | Acción Defensiva | Se puede usar como Acción Defensiva para recibir la mitad del daño del ataque y "caer muerto", si el objetivo falla una tirada de MEN penalizada con -5 para percatarse del engaño, perderá el resto de los ataques que estaban destinados para el usuario.
+- Yo-Ho-Ho | Activable/Estado Continuo | Proporciona +5% ímpetu por cada Rango de esta habilidad a todos los Aliados del usuario en combate.
+- Engañar | Activable/Utilitaria/Mágica | Los objetivos que traten de descubrir las verdaderas intenciones del usuario deberán realizar una tirada de MEN con una penalización de -3 y -1 adicional por cada Rango de esta habilidad.
+- Cerrajería | Habilidad Productiva | Permite abrir y crear candados, más información en el apartado de Habilidades Productivas.
+### Asesino
+- Atributo Favorecido:  RAP
+- Dados de Crecimiento
+	- Vida: 1d12
+	- Aguante: 1d8
+	- Magia: 1d6
+	- Vínculo: 1d10
+#### Especializaciones
+- Gitano: Obtienen la habilidad de "Interpretación". Son especialistas en el disfraz y la actuación, conocidos por sus cualidades para mercadear con información.
+	- Interpretación | Activable/Utilitaria | Fuera de batalla, el Usuario realiza una puesta artística, una distracción, o simplemente pasa natural y desapercibido entre la multitud. Esta actuación puede servir para
+		- Distraer/Engatusar: Penaliza atributos de uno o varios objetivos hasta -3 por cada Rango de la habilidad, a elección del jugador y discreción del narrador.
+		- Escuchar Secretos: Pasando desapercibido o inmiscuyéndose entre conversaciones, el usuario puede prestar atención a las conversaciones a su alrededor en busca de información.
+- Bruto: Obtienen la habilidad de "Golpe Definitivo". Maestros del combate frente a frente, suelen llamarlos matones.
+	- Golpe definitivo | Activable/Acción Principal | El usuario puede gastar 1 ataque para agregar una base de daño igual al Nivel de esta Habilidad a su próximo ataque, esto se puede hacer 1 vez por ataque por cada Rango de esta habilidad. El objetivo contará con un penalizador de Evasión de -15%.
+- Serpiente: Obtienen la habilidad de "Dosis Letal". Expertos en la administración de venenos y toxinas.
+	- Dosis Letal | Activable/Mística/Utilitaria |  Duplica el efecto de la siguiente aplicación de veneno que utilice. Fuera de batalla, genera un penalizador en MEN igual a-3 por Rango de esta Habilidad a objetivos que intenten descubrir si una pieza de comida o bebida ha sido envenenada por el usuario.
+- Sombras: Obtienen la habilidad de "Golpe de Sombras". Los mejores en trabajos furtivos y sigilosos, provenientes de un clan Exclusivo para Kadresio.
+	- Golpe de Sombras | Activable/Utilitaria/Estancia de Batalla |  Fuera de batalla, al atacar a un objetivo Distraído o Incauto, genera Daño Crítico que cuenta con un bono al multiplicador de 100% por cada Rango de esta habilidad. Estancia de Batalla: -50% Reacción, todos los ataques del usuario se dirigen al punto de impacto 1 (Excepto Ráfaga Mortal).
+#### Habilidades
+- Torturar | Activable/Mística/Utilitaria | En batalla, si el usuario causa daño a Vida a un objetivo que reduciría la Vida a 0, el usuario puede decidir detener este daño y mantener al objetivo en 1 de Vida, dejándolo Inconsciente e Incapacitado. Fuera de batalla, se puede utilizar contra un Objetivo durante un interrogatorio para reducir su sanidad en 1d12 multiplicado por el Rango de esta habilidad por cada 5 Aguante gastado.
+- Ráfaga Mortal | Activable/Acción Principal | El usuario realiza una serie rápida de ataques, todos dirigidos al mismo blanco sin un punto de impacto específico ni posibilidad de Crítico Natural. La cantidad de ataques realizada es 1+1d4, este dado avanza al siguiente por cada Rango en esta habilidad.
+- Retirada | Activable/Acción Principal | El usuario puede salir del combate usando esta habilidad, si un oponente intenta evitar esta acción, generará una tirada de Ímpetu/Reacción como si el usuario estuviese atacando, el usuario tendrá un bono de +20% y +5% adicional por cada Rango en esta habilidad.
+- Viaje Rápido | Activable/Mística/Utilitaria | Permite moverse de la forma más eficiente en cualquier ambiente y situación. Fuera de batalla, se utiliza para reemplazar las tiradas de DES , FUE y RAP utilizadas para trepar, saltar o correr. Proporciona un bono virtual de +2 RAP por cada rango de esta habilidad para el cálculo de la velocidad de avance.
+- Mercader de información | Activable/Pasiva/Utilitaria | Como bono pasivo, el usuario tendrá un bono virtual de SUE% de +2 por cada Rango de esta habilidad cuando busque artículos del Mercado Negro. Al llegar a un asentamiento, una tirada de esta habilidad permite conocer la ubicación del Mercado Negro, además de habilitar la opción de comprar o vender información en los puertos y carreteras.
+- Presa confirmada | Activable/Estancia de Batalla | El usuario selecciona un objetivo, este objetivo no puede salir de batalla mientras esta Estancia se mantenga activa. Los ataques del usuario contra el objetivo tendrán los siguientes bonos: +15% Ímpetu, +5% CRIT%, +1 Ataque. Esta habilidad se puede activar una vez por batalla por cada Rango.
