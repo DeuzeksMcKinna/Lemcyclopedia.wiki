@@ -3,10 +3,10 @@ En esta página encontrarás todo lo necesario para llenar tu hoja de personaje,
 
 Comencemos
 
-## Raza
+# Raza
 Escoge 1 de las siguientes razas, adicionalmente puedes escoger 1 de sus Ventajas Raciales:
 
-### Libitaru
+## Libitaru
 
 - Atributo Favorecido: MAG o MEN
 - Atributos Perjudicados: FUE y CON
@@ -20,7 +20,7 @@ Escoge 1 de las siguientes razas, adicionalmente puedes escoger 1 de sus Ventaja
 		- Aplicación: Contacto | Efecto: En combate, el objetivo recibe 1d3 de daño por Ronda, adicionalmente tiene un penalizador de 5% de Reacción.
 	- Cromatóforos: Una vez al día por nivel del Personaje puede cambiar el color y la textura de sus escamas, esto puede proporcionar bonos a discreción del Narrador.
 
-### Kadresio
+## Kadresio
 
 - Atributo Favorecido: N/A
 - Atributos Perjudicados: N/A
@@ -33,7 +33,7 @@ Escoge 1 de las siguientes razas, adicionalmente puedes escoger 1 de sus Ventaja
 	- Reserva Alveolar: Cuentan con 4 puntos de aliento adicionales. Al llegar al Nivel de Personaje 3, pueden respirar en ambientes con humos o vapores nocivos sin recibir los efectos por 4 Rondas o 4 Minutos.
 	- Laringe Moldeable: Con una tirada de CAR con dificultad aumentada en 1 pueden imitar casi a la perfección voces y sonidos animales que hayan escuchado recientemente.
 
-### Terel
+## Terel
 
 - Atributo Favorecido: DES o PRE
 - Atributos Perjudicados: RAP y CAR
@@ -46,7 +46,7 @@ Escoge 1 de las siguientes razas, adicionalmente puedes escoger 1 de sus Ventaja
 	- Visión en Penumbra: Los Terel son capaces de ver perfectamente en la oscuridad.
 	- Uñas Calcificadas: El personaje puede usar sus uñas para realizar Ataques Desarmados que cuentan como Daño Punzante y reciben una base adicional de 1 por Nivel del Personaje.
 
-### Redak
+## Redak
 
 - Atributo Favorecido: FUE o CON
 - Atributos Perjudicados: MEN y MAG
@@ -59,7 +59,7 @@ Escoge 1 de las siguientes razas, adicionalmente puedes escoger 1 de sus Ventaja
 	- Mandíbula de Hierro: Habilita al personaje a usar el ataque de Mordida 1 vez al día por Nivel de Personaje, oponentes que fallen reacción contra este ataque se considerarán en estado de Atrapado
 		- Mordida: Tirada de DES, Base de Daño 1 Rango CON + 1 Rango FUE
 	- Estómago de Hierro: El personaje no se ve afectado por toxinas de Categoría 1 Ingeridas que no sean venenos preparados. Una vez al día por Nivel de Personaje puede anular los efectos de Toxinas y Venenos preparados ingeridos hasta Categoría 2.
-### Shakuni (Disponible a discreción del Narrador)
+## Shakuni (Disponible a discreción del Narrador)
 
 - Atributo Favorecido: DLC WIP
 - Atributos Perjudicados: DLC WIP
@@ -69,7 +69,7 @@ Escoge 1 de las siguientes razas, adicionalmente puedes escoger 1 de sus Ventaja
 - Descripción General: DLC WIP
 - Ventajas Raciales:  DLC WIP
 
-## Empleo
+# Empleo
 Después de seleccionar tu Raza, selecciona el Empleo que tu personaje realizaba antes de comenzar a ser Aventurero.
 - Soldado: +2 Iniciativa. Reduce los daños recibidos a Vida o Aguante en 1 por cada Rango de RAP.
 - Mercenario: Tiene primera prioridad en turnos simultáneos. Sus ataques Cuerpo a Cuerpo tienen una base adicional de 1 Rango de DES.
@@ -89,16 +89,16 @@ Después de seleccionar tu Raza, selecciona el Empleo que tu personaje realizaba
 - Táctico: +5% Ímpetu y Reacción para sus Aliados y sí mismo. Pueden realizar una Táctica adicional por Ronda.
 - Académico: Reduce en 1 Sesión los proceso de Enseñanza y Aprendizaje.
 
-## Clase
+# Clase
 Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
-### Espadachín
+## Espadachín
 - Atributo Favorecido:  CON
 - Dados de Crecimiento
 	- Vida: 1d8
 	- Aguante: 1d20
 	- Magia: 1d4
 	- Vínculo: 1d6
-#### Especializaciones
+## Especializaciones
 - Esgrimista: Anula la mitad (redondeado hacia arriba) de los Penalizadores aplicados a sus tiradas de Ataque de DES. Al usar Espadas de 1 Mano: +5% ímpetu y +5% Evasión.
 - Defensor: Puede utilizar una sola Acción Defensiva con el escudo para cubrirse a sí mismo y a un aliado adyacente. Los escudos de este espadachín reciben 25% menos daño.
 - Danzante: Al tener equipadas
@@ -107,7 +107,7 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 	- Solo una Espada: +5% Evasión
 	Una vez por ronda pueden intercambiar su Arma Secundaria/Escudo como acción libre.
 - Caballero: No pueden ser desarmados. Pueden utilizar la Acción Defensiva de Bloqueo con un Escudo (Tirada Encontrada de CON), durante la misma, el escudo contará con 10% de CON virtual.
-#### Habilidades
+## Habilidades
 - Serenidad | Activable/Utilitaria | Dentro de batalla puede utilizarse en lugar de la Cualidad de ENF para reducir penalizadores. Una tirada exitosa de esta habilidad permite al usuario recuperar Sanidad Temporal igual a 1d6 multiplicado por el Rango de esta habilidad.
 - Inamovible | Estancia de Batalla | El usuario no puede ser Derribado. Durante esta Estancia, el usuario puede elegir recibir en Aguante hasta la mitad del daño por Ataques que fuese a recibir en Vida. El usuario cuenta con un bono virtual de CON igual al Rango de esta habilidad.
 - Guardia | Activable/Utilitaria | Permite interponerse ante el ataque que un Oponente esté realizando contra un Aliado y redirigir la Acción Principal del Objetivo en contra del Espadachín. Esta habilidad se puede utilizar mientras el aliado se encuentre a Máximo 0.5m x Nivel de RAP. Cada Rango de esta habilidad a partir del Rango 2 proporciona 5% de Reacción durante la Acción Principal redirigida.
@@ -135,19 +135,19 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 		- Barrido | Táctica Instantánea/Ataque | Costo de Activación: 35 Aguante | El usuario ataca con su espada a las piernas (Puntos de impacto 6 y 7) del oponente; si el ataque impacta, el oponente deberá realizar una tirada de CON con un penalizador de -1 por cada Rango de El Arte de la Espada, si el oponente falla, será derribado y recibirá daño adicional contundente igual al Nivel de El Arte de la Espada.
 		- Guardia Abierta | Táctica/Estancia de Batalla | Costo de Activación: 20 Aguante | Costo por Ronda: 20 Aguante | +10% Evasión, +5 metros de rango de movimiento para todas las acciones de movimiento. Todos los oponentes que tengan en su rango al usuario deberán realizar sus ataques en su contra.
 
-### Guerrero
+## Guerrero
 - Atributo Favorecido:  FUE
 - Dados de Crecimiento
 	- Vida: 1d20
 	- Aguante: 1d8
 	- Magia: 1d6
 	- Vínculo: 1d4
-#### Especializaciones
+## Especializaciones
 - Bárbaro: +10% de Reacción si no cuentan con armadura, o si portan Armadura Ligera. Su daño desarmado y con armas improvisadas tiene Base de 2 veces Rango de FUE.
 - Tanque: Cuentan con 25% adicional de Carga en Espalda. Sus costos de Aguante y sus penalizadores a Atributos Físicos causados por Sobrecarga se reducen a la mitad.
 - Fanático: Su base de daño de FUE al usar Armas Manuales ignora la Guardia de las armaduras enemigas y el usuario puede elegir si este daño se dirige a Vida o Aguante.
 - Fúrico: Al enfrentarse contra objetivos con Armadura o Escudo, el Guerrero obtiene +20% de Ímpetu. Contra objetivos sin Armadura o Escudo, +1 Ataque.
-#### Habilidades
+## Habilidades
 - Furia | Estancia de Batalla | Mientras esta estancia permanezca activa, el Usuario tendrá una penalización de 20% de Reacción. La base de los Ataques Cuerpo a Cuerpo del usuario aumentará 2 Rangos de FUE. Cada Rango de esta habilidad proporciona 5% de ímpetu.
 - Devastación | Ataque/Activable | Permite al usuario gastar 2 Ataques para realizar un ataque que impacte a todos los objetivos a su alrededor en Rango Cuerpo a Cuerpo. Los objetivos tendrán una penalización de -2% Evasión por cada Rango de esta habilidad.
 - Bestia Acorralada | Activable/Utilitaria | Proporciona al usuario 1 Ataque adicional por cada enemigo contra el que se esté enfrentando por el resto de la ronda. Cada Rango de esta habilidad proporciona +2% CRIT%.
@@ -155,17 +155,17 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 - Resistencia poderosa | Acción Defensiva/Activable | El usuario puede escoger realizar una tirada de esta habilidad en lugar de Reacción para ejecutar una Acción Defensiva que reduce el daño a la Vida y Aguante recibidos en 15% por cada Rango de esta habilidad.
 - Avatar de la Guerra | Estado Continuo/Activable | El usuario no puede quedar Inconsciente durante la duración de este Estado, la cual se determina con 1d4 al activarse. El daño que el usuario reciba a Vida o Aguante durante este Estado no será reducido de sus marcadores temporales, al finalizar este estado, este daño se dividirá en 1d6 de rondas.  Durante este estado, el usuario no puede realizar tiradas de Reacción, Acciones Defensivas, ni activar Habilidades Generales o de otra Clase. Los ataques del usuario tendrán una base adicional de 1 Rango de FUE para 1 Mano y 2 Rangos de FUE para 2 Manos. En el Rango 3 de esta habilidad, el dado de rondas a repartir el daño aumenta a 1d8, en el Rango 4 aumenta a 1d10.
 
-### Cazador
+## Cazador
 - Atributo Favorecido:  DES
 - Dados de Crecimiento
 	- Vida: 1d10
 	- Aguante: 1d12
 	- Magia: 1d6
 	- Vínculo: 1d8
-#### Especializaciones
+## Especializaciones
 - Versátil: Pueden realizar la Acción de Carrera larga con una Sub-Acción y la Acción de Carrera Corta como Acción Libre una vez por Ronda.
 - Furtivo: 
-#### Habilidades
+## Habilidades
 - Cazar | Activable/Continua |  Contra enemigos No-Humanoides el usuario gana +1 Ataque o +1 Disparo por cada Rango de esta habilidad. Los enemigos humanoides que se enfrenten al usuario tendrán una penalización de 5% +5% por Rango en Reacción.
 - Rastreo | Activable/Utilitaria | Permite ubicar y seguir rastros del paso de seres móviles, las pistas obtenidas al activar esta habilidad varían por rango de la siguiente forma:
 	1. Tipo de movimiento (bípedo, cuadrúpedo, etc.) y dirección general
@@ -180,20 +180,20 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 	- Trampa de Resorte | Materiales: 1 Madero, 1 Lingote de Hierro, Armas Arrojadizas (Máximo: 2 por Rango) | Al activarse, un número de armas arrojadizas se lanzan contra el objetivo, el objetivo no puede reaccionar a la primer trampa de este tipo que active en batalla.
 	- Mina de suelo | Materiales: 1 Lingote de Acero, 2 Cuernos de Pólvora, 1 Cristal Ígneo | Al activarse, el objetivo recibe 3d12 daños explosivos. El objetivo entrará en estado Aturdido con una duración igual al Rango de esta habilidad en Rondas.
 
-### Tirador
+## Tirador
 - Atributo Favorecido:  PRE
 - Dados de Crecimiento
 	- Vida: 1d8
 	- Aguante: 1d10
 	- Magia: 1d6
 	- Vínculo: 1d12
-#### Especializaciones
+## Especializaciones
 - Perfeccionista: Al utilizar la habilidad de Francotirar, la posición de los disparos se puede dictar con precisión milimétrica para aplicar efectos adicionales a discreción del Narrador.
 - Gatillo Feliz: Como acción libre pueden realizar una tirada de RAP para recargar.
 - Acechador: Los oponentes que tengan clavadas Flechas o Virotes cuentan con -10% de Reacción contra proyectiles.
 - Artillero: Pueden utilizar Artillería Ligera individualmente. No pueden ser penalizados en PRE para disparos de Artillería Pesada.
 - Bandolero: Mientras sus armas se encuentren en objetos equipados, estas no cuentan contra la Carga total, adicionalmente pueden tener acceso a sus armas como Acción Libre.
-#### Habilidades
+## Habilidades
 - Vista Analítica | Activable/Utilitaria | El usuario selecciona un objetivo y gana conocimiento de sus Marcadores y Atributos principales. El usuario tiene acceso a una pregunta adicional por Rango acerca de: Debilidades, Resistencias, Habilidades Activas, Cualidades, o Ventajas del objetivo. Esta habilidad permite adicionalmente encontrar detalles enfocando su vista en estructuras y otros objetos inmóviles.
 - Tiro Letal | Activable/Utilitaria | El siguiente disparo del usuario contará con 10% adicional de CRIT% multiplicado por el Rango de esta habilidad. El daño crítico de dicho disparo aumenta en 50%.
 - Multi-Tiro | Activable/Acción Principal | Permite atacar a múltiples objetivos al mismo tiempo. Permite seleccionar 1 objetivo + 1  por cada Rango de esta habilidad. El usuario debe ser capaz de realizar todos los disparos sin detenerse a recargar para poder activar la habilidad.
@@ -201,33 +201,33 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 - Paciencia | Activable/Utilitaria | EL usuario obtiene +1 Disparo por cada Ronda que lleve activo en combate. Esta Habilidad se puede usar una vez por día por Rango de la habilidad.
 
 
-### Mago
+## Mago
 - Atributo Favorecido:  MAG
 - Dados de Crecimiento
 	- Vida: 1d6
 	- Aguante: 1d8
 	- Magia: 1d20
 	- Vínculo: 1d4 
-#### Especializaciones
+## Especializaciones
 - Académico: Reduce en 50% el tiempo requerido para aprender Hechizos a través de Libros.
 - Iniciado: Obtiene 2 Hechizos adicionales durante la creación de personaje. Subir de nivel sus Hechizos reduce su costo a 3 EXP por Nivel Actual por Categoría.
 - Linaje: Subir de nivel sus Habilidades Mágicas tiene un costo reducido en 1 EXP por nivel Actual. Recuperan Magia al inicio de cada Ronda iguala a 1d12 multiplicado por su Rango de MAG.
 - Elementalista: +25% de SUE% para aplicar efectos adicionales en Hechizos Elementales. Los efectos elementales que los afecten reducen su duración en 50%.
-#### Habilidades
+## Habilidades
 - Sintonía | Activable/Mágica | Permite recuperar Magia igual a 1d20 multiplicado por el Rango de esta habilidad.
 - Encantamiento | Activable/Mágica/Continua | Permite controlar, al costo de 10 Magia por Ronda/Minuto, objetos inanimados. El límite de objetos está basado en el peso total, teniendo un máximo de peso igual a 1 kg por Cada Rango de esta habilidad multiplicado por su Nivel de MAG.
 - Explosión Mágica | Activable/Mágica/Acción Principal | El usuario hace reverberar la magia a su alrededor, causando daño a los objetivos en un radio igual a 1 m por cada Nivel de MAG (puede ser reducido a voluntad). El daño es igual a 1d4 multiplicado por el Rango de esta habilidad y el Rango de MAG.
 - Transmisión |Activable/Mágica/Efecto Continuo |  El usuario puede establecer conexión con 1 o más aliados. Al quedar establecida esta conexión, el usuario puede tomar Magia de sus compañeros o proporcionarles de su propia Magia. El límite de transmisión de Magia por Ronda es igual a 1d6 por cada Rango de esta habilidad, multiplicado(s) por su Rango de Carisma.
 - Conjuración Poderosa | Activable/Mágica/Estancia de Batalla| Durante esta estancia, el usuario tiene un bonificador de +5% de ímpetu y Probabilidad de efecto Elemental. Adicionalmente el costo para conjurar Hechizos se reduce en 1 por Categoría del Hechizo por Rango de esta habilidad.
 - Distorsión | Activable/Mágica/Utilitaria | Al seleccionar un objeto (tamaño Mediano como máximo) que no se encuentre equipado, obliga al objeto a realizar una tirada de CON% con un penalizador de -5% por cada Rango de esta habilidad, si la tirada falla, el objeto será destruido.
-### Clérigo
+## Clérigo
  - Atributo Favorecido:  MEN
 - Dados de Crecimiento
 	- Vida: 1d8
 	- Aguante: 1d6
 	- Magia: 1d4
 	- Vínculo: 1d20
-#### Especializaciones
+## Especializaciones
 - Devoto: Su equipo de inicio incluye un Talismán de su Heraldo Patrón. Los bonos virtuales de Afinidad Mística que posean cuentan como porcentaje propio.
 - Mártir: Una vez por Batalla/Hora por cada Rango de Mente, pueden gastar X Vida para regenerar Vínculo igual a la cantidad de Vida multiplicada por su Rango de Mente. En batalla , esto es una Acción Libre. Pueden realizar un gasto de 1 Vida permanente para recuperar todo su Vínculo.
 - Monje: Obtienen una Habilidad de tipo Arte Marcial (Excepto El Arte de la Espada) al crear el Personaje. Cuentan con un 1 Táctica Adicional por Ronda.
@@ -237,24 +237,24 @@ Los Clérigos cuentan con una segunda Especialización basada en el Dominio Divi
 - Vicario del Cambio
 - Profeta del Caos
 - Monje de la Realidad
-#### Habilidades
+## Habilidades
 - Rituales Templarios | Activable/Mística/Utilitaria | Permite al clérigo invocar la ayuda de su patrón, brindándole a su grupo y a sí mismo los siguientes bonos virtuales durante 1d4 Rondas: +1 Sub-Acción, +10% Reacción, +1 Iniciativa por cada Rango de esta habilidad.
 - Clarividencia | Activable/Mística/Utilitaria | Fuera de batalla puede utilizarse para recibir una premonición de los próximos minutos, el nivel de detalle se basará en el Rango de esta habilidad y de la discreción del Narrador. En batalla puede usarse al inicio de la ronda para obtener +2% Evasión por Rango de la habilidad por el resto de la ronda.
 - Diplomacia | Pasiva/Mística/Utilitaria | La guía divina exalta la capacidad de conocer y ejecutar rituales sociales. Esta habilidad proporciona un bono virtual pasivo de +1 CAR por Rango.
 - Salmos | Activable/Mística/Utilitaria | Activar esta habilidad al inicio de la Ronda causa que todos los efectos de Rezos, Pociones, Hechizos, etc. que determinen su duración en Rondas por dados tengan el máximo posible de duración. A partir del Rango 2, cada Rango de esta habilidad añade 1 a la duración total de estos efectos.
-### Bribón
+## Bribón
 - Atributo Favorecido:  CAR
 - Dados de Crecimiento
 	- Vida: 1d8
 	- Aguante: 1d10
 	- Magia: 1d12
 	- Vínculo: 1d6
-#### Especializaciones
+## Especializaciones
 - Bardo: Utilizando una tirada de CAR y una Sub-Acción, pueden distraer o confundir a un oponente causando que su siguiente ataque enfoque a un objetivo diferente.
 - Ladrón: Pueden utilizar la habilidad de "Robar" en batalla para robar objetos equipados. Una tirada de CAR con 1 Dificultad Adicional exitosa impide que el oponente se percate.
 - Gitano: Todas sus habilidades de distracción generan 50% adicional de efecto o duran 50% más, dependiendo de las reglas de la Habilidad o de la decisión del jugador.
 - Matón: Utilizando una tirada de CAR y una Sub-Acción, pueden causar que un oponente enfoque su siguiente ataque en el Personaje. Tienen un bono de +1 Iniciativa por cada aliado que tengan en combate.
-#### Habilidades
+## Habilidades
 - Robar | Activable/Utilitaria | Fuera de batalla permite revisar los objetos equipados de un objetivo. Si el usuario decide tomar un objeto, el objetivo puede realizar una tirada de MEN con un penalizador de -3 y -1 adicional por cada Rango de la habilidad, si la tirada falla, el objetivo no se percata de lo sucedido.
 - Amedrentar | Activable/Utilitaria/Efecto Continuo | Fuera de batalla, permite amedrentar objetivos con efectos interpretativos designados por el usuario, si el objetivo desea resistirse, deberá realizar una tirada de VOL con un penalizador de  -1 por Rango de esta habilidad. Dentro de batalla, los oponentes en combate tendrán un penalizador de -1 Iniciativa y -10% de Ímpetu en contra del usuario.
 - Prestidigitación/Escapismo | Activable/Mágica/Utilitaria | Proporciona todos los conocimientos necesarios para el uso de nudos y juegos de manos, con un toquecito de *je ne sais quoi*. El usuario puede escoger un Atributo al cual engañar/aturdir/complicar con esta habilidad (A discreción del Narrador), este Atributo recibirá un penalizador de -2 por cada Rango de esta habilidad.
@@ -271,14 +271,14 @@ Los Clérigos cuentan con una segunda Especialización basada en el Dominio Divi
 - Yo-Ho-Ho | Activable/Estado Continuo | Proporciona +5% ímpetu por cada Rango de esta habilidad a todos los Aliados del usuario en combate.
 - Engañar | Activable/Utilitaria/Mágica | Los objetivos que traten de descubrir las verdaderas intenciones del usuario deberán realizar una tirada de MEN con una penalización de -3 y -1 adicional por cada Rango de esta habilidad.
 - Cerrajería | Habilidad Productiva | Permite abrir y crear candados, más información en el apartado de Habilidades Productivas.
-### Asesino
+## Asesino
 - Atributo Favorecido:  RAP
 - Dados de Crecimiento
 	- Vida: 1d12
 	- Aguante: 1d8
 	- Magia: 1d6
 	- Vínculo: 1d10
-#### Especializaciones
+## Especializaciones
 - Gitano: Obtienen la habilidad de "Interpretación". Son especialistas en el disfraz y la actuación, conocidos por sus cualidades para mercadear con información.
 	- Interpretación | Activable/Utilitaria | Fuera de batalla, el Usuario realiza una puesta artística, una distracción, o simplemente pasa natural y desapercibido entre la multitud. Esta actuación puede servir para
 		- Distraer/Engatusar: Penaliza atributos de uno o varios objetivos hasta -3 por cada Rango de la habilidad, a elección del jugador y discreción del narrador.
@@ -289,7 +289,7 @@ Los Clérigos cuentan con una segunda Especialización basada en el Dominio Divi
 	- Dosis Letal | Activable/Mística/Utilitaria |  Duplica el efecto de la siguiente aplicación de veneno que utilice. Fuera de batalla, genera un penalizador en MEN igual a-3 por Rango de esta Habilidad a objetivos que intenten descubrir si una pieza de comida o bebida ha sido envenenada por el usuario.
 - Sombras: Obtienen la habilidad de "Golpe de Sombras". Los mejores en trabajos furtivos y sigilosos, provenientes de un clan Exclusivo para Kadresio.
 	- Golpe de Sombras | Activable/Utilitaria/Estancia de Batalla |  Fuera de batalla, al atacar a un objetivo Distraído o Incauto, genera Daño Crítico que cuenta con un bono al multiplicador de 100% por cada Rango de esta habilidad. Estancia de Batalla: -50% Reacción, todos los ataques del usuario se dirigen al punto de impacto 1 (Excepto Ráfaga Mortal).
-#### Habilidades
+## Habilidades
 - Torturar | Activable/Mística/Utilitaria | En batalla, si el usuario causa daño a Vida a un objetivo que reduciría la Vida a 0, el usuario puede decidir detener este daño y mantener al objetivo en 1 de Vida, dejándolo Inconsciente e Incapacitado. Fuera de batalla, se puede utilizar contra un Objetivo durante un interrogatorio para reducir su sanidad en 1d12 multiplicado por el Rango de esta habilidad por cada 5 Aguante gastado.
 - Ráfaga Mortal | Activable/Acción Principal | El usuario realiza una serie rápida de ataques, todos dirigidos al mismo blanco sin un punto de impacto específico ni posibilidad de Crítico Natural. La cantidad de ataques realizada es 1+1d4, este dado avanza al siguiente por cada Rango en esta habilidad.
 - Retirada | Activable/Acción Principal | El usuario puede salir del combate usando esta habilidad, si un oponente intenta evitar esta acción, generará una tirada de Ímpetu/Reacción como si el usuario estuviese atacando, el usuario tendrá un bono de +20% y +5% adicional por cada Rango en esta habilidad.
