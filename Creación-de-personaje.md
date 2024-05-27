@@ -3,7 +3,7 @@ En esta página encontrarás todo lo necesario para llenar tu hoja de personaje,
 
 Comencemos
 
---- 
+
 <details>
   <summary><h1> Raza</h1></summary> 
 Escoge 1 de las siguientes razas, adicionalmente puedes escoger 1 de sus Ventajas Raciales:
@@ -74,8 +74,7 @@ Libitaru</h2></summary>
 - ~~Ventajas Raciales:  DLC WIP~~
 </details></details>
 
---- 
-
+---
 <details>
   <summary>
 <h1>Empleo</h1></summary>
