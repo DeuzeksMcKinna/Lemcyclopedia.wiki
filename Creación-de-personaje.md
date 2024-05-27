@@ -3,6 +3,7 @@ En esta página encontrarás todo lo necesario para llenar tu hoja de personaje,
 
 Comencemos
 
+--- 
 <details>
   <summary><h1> Raza</h1></summary> 
 Escoge 1 de las siguientes razas, adicionalmente puedes escoger 1 de sus Ventajas Raciales:
@@ -72,6 +73,9 @@ Libitaru</h2></summary>
 - ~~Descripción General: DLC WIP~~
 - ~~Ventajas Raciales:  DLC WIP~~
 </details></details>
+
+--- 
+
 <details>
   <summary>
 <h1>Empleo</h1></summary>
@@ -94,6 +98,8 @@ Después de seleccionar tu Raza, selecciona el Empleo que tu personaje realizaba
 - Bardo: Obtiene la habilidad de "Tocar y Componer Música". Pueden usar esta habilidad dentro de batalla como Acción Principal para proporcionar a sus Aliados un bono de +2 Iniciativa.
 - Táctico: +5% Ímpetu y Reacción para sus Aliados y sí mismo. Pueden realizar una Táctica adicional por Ronda.
 - Académico: Reduce en 1 Sesión los proceso de Enseñanza y Aprendizaje.</details>
+---
+
 
 <details>
   <summary><h1>Clase</h1></summary>
@@ -144,6 +150,7 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 		- Apertura | Táctica Instantánea/Ataque | Costo de Activación: 35 Aguante |  El usuario realiza una patada al Torso (Punto de impacto 2) del oponente, si el oponente falla la tirada de reacción, recibirá como penalización para su siguiente tirada: -20% Reacción y -10% Evasión.
 		- Barrido | Táctica Instantánea/Ataque | Costo de Activación: 35 Aguante | El usuario ataca con su espada a las piernas (Puntos de impacto 6 y 7) del oponente; si el ataque impacta, el oponente deberá realizar una tirada de CON con un penalizador de -1 por cada Rango de El Arte de la Espada, si el oponente falla, será derribado y recibirá daño adicional contundente igual al Nivel de El Arte de la Espada.
 		- Guardia Abierta | Táctica/Estancia de Batalla | Costo de Activación: 20 Aguante | Costo por Ronda: 20 Aguante | +10% Evasión, +5 metros de rango de movimiento para todas las acciones de movimiento. Todos los oponentes que tengan en su rango al usuario deberán realizar sus ataques en su contra.</details>
+---
 
 <details>
   <summary><h2>Guerrero</h2></summary>
@@ -166,7 +173,7 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 - Estampida | Ataque/Acción Principal | El usuario corre hasta entrar en Rango Cuerpo a Cuerpo con su objetivo (Máximo: 1m de desplazamiento por Nivel de RAP) y realiza un Ataque que cuenta con Base Adicional igual a 3 Rangos de FUE. El objetivo de este ataque deberá realizar una tirada de CON, para la cual tendrá un penalizador de -1 por cada Rango de esta habilidad, si esta tirada falla será Derribado.
 - Resistencia poderosa | Acción Defensiva/Activable | El usuario puede escoger realizar una tirada de esta habilidad en lugar de Reacción para ejecutar una Acción Defensiva que reduce el daño a la Vida y Aguante recibidos en 15% por cada Rango de esta habilidad.
 - Avatar de la Guerra | Estado Continuo/Activable | El usuario no puede quedar Inconsciente durante la duración de este Estado, la cual se determina con 1d4 al activarse. El daño que el usuario reciba a Vida o Aguante durante este Estado no será reducido de sus marcadores temporales, al finalizar este estado, este daño se dividirá en 1d6 de rondas.  Durante este estado, el usuario no puede realizar tiradas de Reacción, Acciones Defensivas, ni activar Habilidades Generales o de otra Clase. Los ataques del usuario tendrán una base adicional de 1 Rango de FUE para 1 Mano y 2 Rangos de FUE para 2 Manos. En el Rango 3 de esta habilidad, el dado de rondas a repartir el daño aumenta a 1d8, en el Rango 4 aumenta a 1d10.</details>
-
+---
 <details>
   <summary><h2>Cazador</h2></summary>
 
@@ -193,7 +200,7 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 	- Trampa de pie | Materiales: 2 Lingotes de Hierro |  Al activarse, el objetivo entrará en estado de Inmovilizado hasta el final de la ronda. Mientras no sea removida, el objetivo tendrá un penalizador de RAP igual a -2 por Rango de la habilidad. 
 	- Trampa de Resorte | Materiales: 1 Madero, 1 Lingote de Hierro, Armas Arrojadizas (Máximo: 2 por Rango) | Al activarse, un número de armas arrojadizas se lanzan contra el objetivo, el objetivo no puede reaccionar a la primer trampa de este tipo que active en batalla.
 	- Mina de suelo | Materiales: 1 Lingote de Acero, 2 Cuernos de Pólvora, 1 Cristal Ígneo | Al activarse, el objetivo recibe 3d12 daños explosivos. El objetivo entrará en estado Aturdido con una duración igual al Rango de esta habilidad en Rondas.</details>
-
+---
 <details>
   <summary><h2>Tirador</h2></summary>
 
@@ -215,7 +222,7 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 - Multi-Tiro | Activable/Acción Principal | Permite atacar a múltiples objetivos al mismo tiempo. Permite seleccionar 1 objetivo + 1  por cada Rango de esta habilidad. El usuario debe ser capaz de realizar todos los disparos sin detenerse a recargar para poder activar la habilidad.
 - Francotirar | Activable/Estancia de Batalla | -40% Reacción. Permite elegir el punto de impacto de los disparos. Cada tiro consume 6 Disparos -1 por Rango de esta Habilidad.
 - Paciencia | Activable/Utilitaria | EL usuario obtiene +1 Disparo por cada Ronda que lleve activo en combate. Esta Habilidad se puede usar una vez por día por Rango de la habilidad.</details>
-
+---
 <details>
   <summary><h2>Mago</h2></summary>
 
@@ -237,6 +244,7 @@ Posteriormente elige la Clase de tu Aventurero y 2 Habilidades de Clase.
 - Transmisión |Activable/Mágica/Efecto Continuo |  El usuario puede establecer conexión con 1 o más aliados. Al quedar establecida esta conexión, el usuario puede tomar Magia de sus compañeros o proporcionarles de su propia Magia. El límite de transmisión de Magia por Ronda es igual a 1d6 por cada Rango de esta habilidad, multiplicado(s) por su Rango de Carisma.
 - Conjuración Poderosa | Activable/Mágica/Estancia de Batalla| Durante esta estancia, el usuario tiene un bonificador de +5% de ímpetu y Probabilidad de efecto Elemental. Adicionalmente el costo para conjurar Hechizos se reduce en 1 por Categoría del Hechizo por Rango de esta habilidad.
 - Distorsión | Activable/Mágica/Utilitaria | Al seleccionar un objeto (tamaño Mediano como máximo) que no se encuentre equipado, obliga al objeto a realizar una tirada de CON% con un penalizador de -5% por cada Rango de esta habilidad, si la tirada falla, el objeto será destruido.</details>
+---
 <details>
   <summary><h2>Clérigo</h2></summary>
 
@@ -261,6 +269,7 @@ Los Clérigos cuentan con una segunda Especialización basada en el Dominio Divi
 - Clarividencia | Activable/Mística/Utilitaria | Fuera de batalla puede utilizarse para recibir una premonición de los próximos minutos, el nivel de detalle se basará en el Rango de esta habilidad y de la discreción del Narrador. En batalla puede usarse al inicio de la ronda para obtener +2% Evasión por Rango de la habilidad por el resto de la ronda.
 - Diplomacia | Pasiva/Mística/Utilitaria | La guía divina exalta la capacidad de conocer y ejecutar rituales sociales. Esta habilidad proporciona un bono virtual pasivo de +1 CAR por Rango.
 - Salmos | Activable/Mística/Utilitaria | Activar esta habilidad al inicio de la Ronda causa que todos los efectos de Rezos, Pociones, Hechizos, etc. que determinen su duración en Rondas por dados tengan el máximo posible de duración. A partir del Rango 2, cada Rango de esta habilidad añade 1 a la duración total de estos efectos.</details>
+---
 <details>
   <summary><h2>Bribón</h2></summary>
 
@@ -292,6 +301,7 @@ Los Clérigos cuentan con una segunda Especialización basada en el Dominio Divi
 - Yo-Ho-Ho | Activable/Estado Continuo | Proporciona +5% ímpetu por cada Rango de esta habilidad a todos los Aliados del usuario en combate.
 - Engañar | Activable/Utilitaria/Mágica | Los objetivos que traten de descubrir las verdaderas intenciones del usuario deberán realizar una tirada de MEN con una penalización de -3 y -1 adicional por cada Rango de esta habilidad.
 - Cerrajería | Habilidad Productiva | Permite abrir y crear candados, más información en el apartado de Habilidades Productivas.</details>
+---
 <details>
   <summary><h2>Asesino</h2></summary>
 
