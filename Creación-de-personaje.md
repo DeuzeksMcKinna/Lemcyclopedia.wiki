@@ -13,6 +13,7 @@ Libitaru</h2></summary>
 
 - Atributo Favorecido: MAG o MEN
 - Atributos Perjudicados: FUE y CON
+- Cualidad Favorecida: ENF
 - Continente de Origen: Jenku
 - Rango de Alturas: 1.40m a 1.70m
 - Rango de Peso: 45kg a 85kg
@@ -40,6 +41,7 @@ Libitaru</h2></summary>
 
 - Atributo Favorecido: DES o PRE
 - Atributos Perjudicados: RAP y CAR
+- Cualidad Favorecida: SUE
 - Continente de Origen: Azat (Sub-continente de Estoyvech)
 - Rango de Alturas: 1.10m a 1.40m (Encorvados)
 - Rango de Peso: 65kg a 120kg
@@ -53,6 +55,7 @@ Libitaru</h2></summary>
 
 - Atributo Favorecido: FUE o CON
 - Atributos Perjudicados: MEN y MAG
+- Cualidad Favorecida: VOL
 - Continente de Origen: Tektro
 - Rango de Alturas: 1.70 a 2.10
 - Rango de Peso: 90kg a 130kg
