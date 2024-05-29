@@ -331,3 +331,115 @@ Los Clérigos cuentan con una segunda Especialización basada en el Dominio Divi
 - Viaje Rápido | Activable/Mística/Utilitaria | Permite moverse de la forma más eficiente en cualquier ambiente y situación. Fuera de batalla, se utiliza para reemplazar las tiradas de DES , FUE y RAP utilizadas para trepar, saltar o correr. Proporciona un bono virtual de +2 RAP por cada rango de esta habilidad para el cálculo de la velocidad de avance.
 - Mercader de información | Activable/Pasiva/Utilitaria | Como bono pasivo, el usuario tendrá un bono virtual de SUE% de +2 por cada Rango de esta habilidad cuando busque artículos del Mercado Negro. Al llegar a un asentamiento, una tirada de esta habilidad permite conocer la ubicación del Mercado Negro, además de habilitar la opción de comprar o vender información en los puertos y carreteras.
 - Presa confirmada | Activable/Estancia de Batalla | El usuario selecciona un objetivo, este objetivo no puede salir de batalla mientras esta Estancia se mantenga activa. Los ataques del usuario contra el objetivo tendrán los siguientes bonos: +15% Ímpetu, +5% CRIT%, +1 Ataque. Esta habilidad se puede activar una vez por batalla por cada Rango.</details></details>
+
+Experiencia, Atributos, y Marcadores
+Una vez que tengas tu clase y tus primeras dos habilidades de clase, es momento de construir los números de tu personaje.
+## Experiencia Inicial
+
+Los personajes obtendrán un total de 300+4d100 EXP para repartir en sus atributos y Cualidades.
+## Llenado de Atributos
+1. Asigna uno de los Atributos Favorecidos de tu Raza en Nivel 2, el otro en Nivel 4. A partir de este punto, para bonos de crecimiento y bonos de atributo favorecido, el Atributo que inicia en 2 es el que recibirá dichos bonos y ventajas.
+2. Asigna el resto de los atributos a Nivel 1.
+3. Recomendado: Escribe el costo de EXP por nivel de cada atributo, los Atributos normales tienen un costo de 5 EXP por Nivel existente, los Atributos perjudicados tienen un costo de 6 EXP por Nivel existente y los Favorecidos pueden tener un costo de 4 EXP o 3 EXP dependiendo si son favorecidos sólo por la Raza o la Clase, o si lo son por ambos.
+4. Asigna tus cualidades a Nivel 1
+5. Recomendado: Escribe el costo de EXP por nivel de cada Cualidad, las Cualidades tienen normalmente un costo de 7 EXP por nivel existente, las Cualidades Favorecidas tienen un costo de 6 EXP por nivel existente.
+6. Puedes gastar la EXP que tengas disponible y guardar alguna porción para las etapas siguientes.
+## Llenado de Marcadores
+Basado en los Niveles que asignaste a tus atributos y Cualidades, haz los siguientes cálculos para determinar tus Marcadores iniciales, a estos cálculos le aumentarás el máximo del dado de crecimiento correspondiente por tu Clase.
+- Vida: CON + SUE
+- Aguante: CON + VOL
+- Vínculo: MEN + ENF + 30
+- Sanidad: SUE + VOL + ENF + 40
+- Magia: MAG + Sanidad
+Recordatorio: Cada vez que aumentes tu nivel en estos Atributos o Cualidades, también aumentarás un punto en tus marcadores.
+
+### Compras de Marcadores
+Si lo deseas, puedes realizar compras en los Marcadores basados en Atributos, el límite de compras es igual a 1 por cada Rango en el Atributo. El costo de esta compra es progresivo, iniciando en 12 EXP, y se duplica por cada compra existente.
+La cantidad a aumentar es determinada por el dado de crecimiento que tenga la Clase del personaje.
+
+# Habilidades Generales
+Una vez que hayas terminado de calcular tus Atributos, Cualidades y Marcadores, puedes escoger tus Habilidades Generales, para esto obtendrás una cantidad de experiencia adicional igual a 1+1d4 multiplicado por 30, adicionalmente puedes usar cualquier cantidad de EXP que hayas ahorrado de los procesos anteriores. Puedes escoger también una habilidad adicional de tu Clase al costo de 30 EXP y una habilidad de alguna otra Clase al costo de 90 EXP.
+
+## Habilidades Generales de 30 EXP
+- Nadar | RAP | Pasiva/Utilitaria | Permite un mejor movimiento al estar sumergido, cada rango de esta habilidad proporciona 1/4 del Nivel de RAP como metros de movimiento por ronda bajo el agua. Adicionalmente, tener esta habilidad anula los penalizadores de Iniciativa y Reacción causados por el estado de Sumergido.
+- Cocinar | DES | Activable/Utilitaria | Permite preparar alimentos a partir de ingredientes básicos mientras esté fuera de batalla. Estos alimentos, al ser consumidos, remueven 1d4 de penalizadores a Atributos o Cualidades por cada Rango de la habilidad.
+- Tocar y Componer Música | CAR | Activable/Utilitaria | Permite ejecutar obras musicales cuya cualidad dependerá del nivel de esta habilidad. Los Aliados y objetivos neutrales que escuchen esta música perderán tendrán un bonificador virtual para un Atributo a elección del usuario igual a 1d4 multiplicado por el Rango de esta habilidad.
+- Salto Largo | FUE | Activable/Utilitaria | Agrega un multiplicador de 25% a la distancia de salto fuera de batalla.
+- Artesanía | DES | Habilidad Productiva | Permite la fabricación de artefactos de uso común y sencillo con destrezas como Carpintería, Orfebrería, Platería o Sastrería básicas. La calidad de los trabajos varía dependiendo del Nivel de esta habilidad.
+- Danza | CAR | Activable/Utilitaria | Permite distraer o engatusar objetivos, proporcionando un penalizador de MEN igual a -1 por Rango de esta habilidad.
+- Pintar | DES | Activable/Utilitaria | Permite crear y recrear imágenes usando dibujo o pintura, la calidad y fidelidad de estas obras varía dependiendo del Nivel de esta habilidad.
+- Valuar | MEN | Activable/Utilitaria | Permite conocer el valor monetario de objetos comerciables, proporciona 2.5% de descuento en servicios por Rango de la habilidad.
+- Atención | MEN | Activable/Utilitaria | Agudiza el oído, permite escuchar con detalle sonidos a una distancia de 5m + 5m por cada Rango de la habilidad.
+- Huir | RAP | Activable/Utilitaria/Acción Principal | Fuera de batalla, se puede utilizar en lugar de RAP para tiradas de carrera durante persecuciones. En batalla, permite intentar salir de batalla, el oponente puede intentar impedir este escape con una tirada de Reacción, el usuario tendrá un bono de Ímpetu igual a 5% por cada Rango de esta habilidad.
+- Esconderse | DES | Activable/Utilitaria | Permite buscar y utilizar sitios para esconderse o eliminar los rastros de haber pasado por un área si se usa preventivamente. Los objetivos que intenten buscar al usuario deberán superar una tirada de MEN con una dificultad adicional por cada 2 Rangos de esta habilidad.
+- Lenguaje | MEN | Activable/Pasiva/Utilitaria | Permite hablar uno de los lenguajes Raciales, habilitando la comprensión y expresión escrita y hablada de los mismos.
+## Habilidades Generales de 60 EXP
+- Comerciar | CAR | Activable/Pasiva/Utilitaria | Permite utilizar tiradas de CAR para intentar regatear u ofrecer Trueques. Se puede utilizar de forma Activa para cambios engañosos o marcadamente a favor del usuario, los Objetivos que intenten rehusarse o darse cuenta de la naturaleza engañosa tendrán un penalizador de MEN igual a-2 por Rango de esta habilidad.
+- Herrería | DES | Habilidad Productiva | Se utiliza para crear y reparar Armaduras y Escudos, además de trabajar y fabricar lingotes y placas de metal. Más detalles en [[Habilidades Productivas]]
+- Armería | DES | Habilidad Productiva | Se utiliza para crear y reparar Armas Manuales, además de trabajar y fabricar lingotes y placas de metal. Más detalles en [[Habilidades Productivas]]
+- Apotecaria | DES | Habilidad Productiva | Habilidad que permite el uso práctico de Hierbas, Esencias y Toxinas en fabricación de pociones y venenos. Más detalles en [[Habilidades Productivas]]
+- Alquimia | DES | Habilidad Productiva | Habilidad utilizada para crear artículos Místicos y Mágicos. Más detalles en [[Habilidades Productivas]]
+- Arsenal | DES | Habilidad Productiva | Habilidad utilizada para crear Armas de fuego, municiones y explosivos. Más detalles en [[Habilidades Productivas]]
+- Joyería | DES | Habilidad Productiva | Habilidad utilizada para trabajar gemas, talismanes y engarces. Más detalles en [[Habilidades Productivas]]
+- Herbolaria | MEN | Activable/Utilitaria | Permite identificar y recolectar plantas medicinales y utilitarias. Adicionalmente permite reconocer los efectos de una planta o veneno al probarlos. Más detalles en [[Habilidades Productivas]]
+- Orientación | MEN | Activable/Utilitaria | Permite utilizarse como tirada preventiva para evitar perderse por caminos desconocidos, también habilita utilizar pistas y recursos en el ambiente para deducir la dirección general.
+- Rezo de Bendición | MEN | Activable/Mística/Utilitaria | Permite realizar un Rezo a los Dioses de los altos Dominios, esta habilidad se puede activar una vez al día por Rango. Al activarse, el usuario hace una tirada de 1d4 y recibirá alguno de los siguientes efectos:
+	1. Iluminación Divina: Proporciona un consejo o visión.
+	2. Mano Correctora: Permite repetir la tirada del primer fallo crítico en batalla, el primer fallo normal se convierte en un éxito.
+	3. Guía divina: Durante el resto del día, una habilidad a elección del usuario tendrá un bono virtual de +2.
+	4. Temple Sagrado: Durante el resto del día, un atributo a elección del jugador tendrá un bono virtual de +2.
+- Liderazgo | CAR | Activable/Utilitaria | Durante una ronda, el usuario puede compartir un bono circunstancial temporal con sus aliados en combate, la cantidad de bonos a compartir aumenta en 1 por Rango de esta habilidad.
+- Conocer al Enemigo | MEN | Activable/Utilitaria | Permite conocer los siguientes aspectos de un oponente dependiendo del Rango de la habilidad
+	1. Vida
+	2. Aguante
+	3. Habilidades Activas
+	4. Tácticas Activas
+- Seducir | CAR | Activable/Utilitaria | Se puede utilizar para tratar de seducir a un objetivo, el cuál tendrá una penalización de VOL igual a -1 por Rango de esta habilidad.
+## Habilidades Generales de 90 EXP
+- Frenesí de Batalla | DES | Activable/Utilitaria | Proporciona 1d4 de ataques adicionales durante la Ronda. Esta habilidad se puede activar 1 vez al día por Rango.
+- Sigilo | DES | Activable/Utilitaria | Permite al usuario avanzar de manera silenciosa y pasar desapercibido. Los objetivos que traten de descubrir al usuario tendrán un penalizador de MEN igual a -2 por Rango de esta habilidad.
+- Tácticas de Supervivencia | MEN | Activable/Pasiva/Utilitaria | Conocimientos variados de cómo sobrevivir en la naturaleza y situaciones de riesgo, desde cómo armar una tienda de campaña hasta cómo detener un sangrado. Adicionalmente proporciona 1 recurso natural adicional en recolecciones por cada Rango de esta habilidad.
+- Detectar y Desactivar Trampas | DES | Activable/Utilitaria | Permite localizar y tratar de inhabilitar Trampas, la dificultad de tirada de esta habilidad se determinará por el Rango de la habilidad que creó la trampa en cuestión.
+- Curandero | MEN | Activable/Utilitaria/Acción Principal | En batalla permite detener los efectos de Sangrado utilizando telas o vendajes. Fuera de batalla se puede utilizar para generar una Curación a Vida de 6+1d6 multiplicado por el Rango de esta habilidad.
+## Asignación de Nivel de Habilidades
+Cuando hayas escogido tus habilidades, su Nivel inicial será igual a 1 + el Rango de su Atributo Modificador
+
+# Ventajas Iniciales
+## Por atributo favorecido
+Dependiendo de tus Atributos Favorecidos obtendrás uno de las siguientes Ventajas. Si el Atributo es Favorecido por Raza y Clase, sólo podrás tomar una de las Ventajas.
+- FUE
+	- La carga en Espalda total se multiplica por 150%
+	- Los ataques cuerpo a cuerpo cuentan con 1 Rango de Fuerza como bono de base
+- RAP
+	- La iniciativa del personaje se tira con 1d10+1d4
+	- El personaje tiene un bono de +1d10% de Reacción e Ímpetu
+- MEN
+	- +1 Sub-Acción para Rezos o Habilidades Místicas
+	- Cada compra de Vínculo proporciona +5 Vínculo, cada aumento de Nivel de MEN aumenta +1 Vínculo.
+- MAG
+	- +1 Capacidad de Hechizos
+	- Cada Compra de Magia proporciona +10 Magia, cada aumento de Nivel de MAG aumenta +1 Magia.
+- DES
+	- El bono Natural de Ímpetu y Reacción se calcula con DES en lugar de RAP
+	- El bono Natural de Iniciativa se calcula con DES en lugar de Rapidez
+- CON
+	- Cada Compra de Vida proporciona +5 Vida
+	- Cada Compra de Aguante proporciona +5 Aguante
+- PRE
+	- Una vez por Batalla, el primer disparo puede dirigirse al punto de impacto a elección.
+	- +5% CRIT%
+- CAR
+	- +5% Suerte%
+	- Reduce en 1d6 todas las pérdidas temporales de Sanidad
+## Ventajas Generales Adquiribles
+Estas ventajas pueden comprarse durante la creación de personaje por un costo de 30 EXP (a menos que la Ventaja especifique otro costo).
+- Entrenamiento Prodigioso | General | El personaje obtendrá +1 EXP por Rango en el Aspecto que esté entrenando.
+- Improvisación | General | Si el personaje no cuenta con la Proficiencia para utilizar un arma, su dificultad se reducirá en 1.
+- Luchador | General | Los oponentes tendrán +1 Dificultad en tiradas de Agarre contra el usuario.
+- Piernas de Hierro | General | Las patadas del usuario cuentan con una base adicional igual al Rango de CON.
+- Clase Social | General | Agrega los siguientes recursos dependiendo del nivel que se obtenga
+	- Clase media | 50 EXP | +12 Oro, el personaje cuenta con una modesta residencia en una villa o un Rancho de 1 Hectárea, y una cuenta de ahorro bancaria que genera 2 Oro al mes.
+	- Clase media-alta | 100 EXP | +25 Oro, el personaje cuenta con una Residencia en una Ciudad, o en su defecto con un Rancho de 5 Hectáreas, y una cuenta de ahorro bancaria que genera 10 Oro por mes.
+	- Clase Alta | 300 EXP | +100 Oro, el personaje tiene una Prestigiosa Residencia en una Capital, un Rancho de 20 Hectáreas o un pequeño Castillo, una cuenta de banco que genera 25 Oro al mes, adicionalmente puede tener un segundo paquete de Inicio de su Clase.
+- Duelista Defensivo | General | Al usar Espadas o Cuchillas, obtiene un bono de Evasión igual a su Rango de DES.
+- Planificador | General | +2 Iniciativa, al inicio del combate el usuario tiene un turno adicional donde puede realizar acciones de movimiento o sub-acciones no aflictivas.
