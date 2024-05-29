@@ -332,7 +332,7 @@ Los Clérigos cuentan con una segunda Especialización basada en el Dominio Divi
 - Mercader de información | Activable/Pasiva/Utilitaria | Como bono pasivo, el usuario tendrá un bono virtual de SUE% de +2 por cada Rango de esta habilidad cuando busque artículos del Mercado Negro. Al llegar a un asentamiento, una tirada de esta habilidad permite conocer la ubicación del Mercado Negro, además de habilitar la opción de comprar o vender información en los puertos y carreteras.
 - Presa confirmada | Activable/Estancia de Batalla | El usuario selecciona un objetivo, este objetivo no puede salir de batalla mientras esta Estancia se mantenga activa. Los ataques del usuario contra el objetivo tendrán los siguientes bonos: +15% Ímpetu, +5% CRIT%, +1 Ataque. Esta habilidad se puede activar una vez por batalla por cada Rango.</details></details>
 
-Experiencia, Atributos, y Marcadores
+# Experiencia, Atributos, y Marcadores
 Una vez que tengas tu clase y tus primeras dos habilidades de clase, es momento de construir los números de tu personaje.
 ## Experiencia Inicial
 
