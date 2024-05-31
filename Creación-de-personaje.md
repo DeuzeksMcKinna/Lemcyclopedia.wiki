@@ -443,6 +443,8 @@ Estas ventajas pueden comprarse durante la creación de personaje por un costo d
 	- Clase Alta | 300 EXP | +100 Oro, el personaje tiene una Prestigiosa Residencia en una Capital, un Rancho de 20 Hectáreas o un pequeño Castillo, una cuenta de banco que genera 25 Oro al mes, adicionalmente puede tener un segundo paquete de Inicio de su Clase.
 - Duelista Defensivo | General | Al usar Espadas o Cuchillas, obtiene un bono de Evasión igual a su Rango de DES.
 - Planificador | General | +2 Iniciativa, al inicio del combate el usuario tiene un turno adicional donde puede realizar acciones de movimiento o sub-acciones no aflictivas.
+
+
 | Metal | Bronce  | Hierro  | Acero   | Dramio  | Benedio |
 | ----- | ------- | ------- | ------- | ------- | ------- |
 | Base  | 1d3     | 1d4     | 1d6     | 1d8     | 1d10    |
