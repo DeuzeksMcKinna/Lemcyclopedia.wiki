@@ -118,6 +118,7 @@
 | Acero   | 2         | 1d10 | 65%  | 0.50    |
 | Dramio  | 3         | 1d12 | 65%  | 0.50    |
 | Benedio | 4         | 1d20 | 75%  | 0.20    |
+
 2 Manos
 
 | Metal   | Categoría | Base     | CON% | Peso kg |
@@ -161,6 +162,7 @@
 | Acero   | 2         | 3 + 1d6  | 60%  | 0.35    |
 | Dramio  | 3         | 4 + 1d6  | 60%  | 0.35    |
 | Benedio | 4         | 5 + 1d10 | 70%  | 0.20    |
+
 2 Manos
 
 | Metal   | Categoría | Base      | CON% | Peso kg |
@@ -199,6 +201,7 @@
 | Acero   | 2         | 4 + 1d3 | 65%  | 0.60    |
 | Dramio  | 3         | 6 + 1d3 | 65%  | 0.60    |
 | Benedio | 4         | 8 + 1d4 | 75%  | 0.30    |
+
 2 Manos
 
 | Metal   | Categoría | Base     | CON% | Peso kg |
