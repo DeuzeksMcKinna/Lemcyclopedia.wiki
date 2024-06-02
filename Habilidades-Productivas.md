@@ -280,6 +280,57 @@
 	- Materiales: 1 Lingote de Moku'Gan'Hé Perfecto, Sesión de Armería (2 horas)
 - Parka: Si el daño de esta arma reduce la Vida del objetivo a 0, el objetivo pierde la mitad de su turnos de Agonía (mínimo final: 1). Si se utiliza esta arma para Matar a un objetivo en Agonía, el usuario regenera 1 Dado de Aumento de todos sus marcadores.
 	- Materiales: 1 Ópalo Negro o 10 porciones de Polvo del mismo, Sesión de Armería (2 Horas)
+### Armas de Rango
+#### Arcos
+##### Datos Generales
+- Tipo de Ataque/Daño
+	- Proyectil (Depende de la Munición): Tirada Estándar de PRE (Gasta Disparos)
+- Bonos Innatos: Su Capacidad de Munición es igual a la capacidad del Carcaj
+- Materiales:
+	- Cortos: 2 Maderos, 3 tiras de Cuero
+	- Largos: 4 Maderos, 5 tiras de Cuero
+##### Atributos por Material
+Cortos
+
+| Madera   | Categoría | Rango m      | CON% | Peso kg |
+| -------- | --------- | ------------ | ---- | ------- |
+| Olmo     | 1         | 20           | 25%  | 0.20    |
+| Boj      | 1         | 30           | 35%  | 0.20    |
+| Tejo     | 2         | 30 + 1/2 FUE | 55%  | 0.20    |
+| Abedul   | 3         | 50           | 45%  | 0.20    |
+| Sicomoro | 4         | 70           | 65%  | 0.20    |
+Largos
+
+| Madera   | Categoría | Rango m  | CON% | Peso kg |
+| -------- | --------- | -------- | ---- | ------- |
+| Olmo     | 1         | 30       | 25%  | 0.20    |
+| Boj      | 1         | 45       | 35%  | 0.20    |
+| Tejo     | 2         | 45 + FUE | 55%  | 0.20    |
+| Abedul   | 3         | 75       | 45%  | 0.20    |
+| Sicomoro | 4         | 105      | 65%  | 0.20    |
+
+##### Habilidades Exclusivas
+- 
+
+##### Mejoras Exclusivas
+#### Ballestas
+##### Datos Generales
+##### Atributos por Material
+##### Habilidades Exclusivas
+##### Mejoras Exclusivas
+#### Habilidades Generales
+- Iniciativa: +1 Iniciativa al usar esta arma.
+	- Materiales: Lija de Forja, Sesión de Armería (1 Hora)
+- Ímpetu: Agrega 1d10% de ímpetu a los ataques realizados con esta arma
+	- Materiales: Aceite de Fragua, Sesión de Armería (1 Hora)
+- Sub-Acción: Proporciona una sub-acción adicional por Ronda para ser usada con Habilidades, Tácticas, o algún otro elemento que interactúe con esta arma.
+	- Materiales: Lija de forja, Sesión de Armería (1 Hora)
+- Crítico: Proporciona +5% adicional a tiradas de Crit% realizadas para Disparos de esta arma.
+	- Materiales: Lija de forja, Sesión de Armería (1 Hora)
+#### Mejoras Generales
+
+
+
 # Apotecaria
 
 # Alquimia
