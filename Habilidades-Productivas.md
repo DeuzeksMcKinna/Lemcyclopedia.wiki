@@ -299,6 +299,7 @@ Cortos
 | Tejo     | 2         | 30 + 1/2 FUE | 55%  | 0.20    |
 | Abedul   | 3         | 50           | 45%  | 0.20    |
 | Sicomoro | 4         | 70           | 65%  | 0.20    |
+
 Largos
 
 | Madera   | Categoría | Rango m  | CON% | Peso kg |
