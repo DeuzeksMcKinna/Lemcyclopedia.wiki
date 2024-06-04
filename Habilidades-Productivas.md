@@ -304,21 +304,97 @@ Largos
 
 | Madera   | Categoría | Rango m  | CON% | Peso kg |
 | -------- | --------- | -------- | ---- | ------- |
-| Olmo     | 1         | 30       | 25%  | 0.20    |
-| Boj      | 1         | 45       | 35%  | 0.20    |
-| Tejo     | 2         | 45 + FUE | 55%  | 0.20    |
-| Abedul   | 3         | 75       | 45%  | 0.20    |
-| Sicomoro | 4         | 105      | 65%  | 0.20    |
+| Olmo     | 1         | 30       | 25%  | 0.40    |
+| Boj      | 1         | 45       | 35%  | 0.40    |
+| Tejo     | 2         | 45 + FUE | 55%  | 0.40    |
+| Abedul   | 3         | 75       | 45%  | 0.40    |
+| Sicomoro | 4         | 105      | 65%  | 0.40    |
 
 ##### Habilidades Exclusivas
-- 
+- WIP
 
 ##### Mejoras Exclusivas
+- WIP
+
+#### Flechas
+##### Datos Generales
+- Materiales (Por 10 Flechas)
+	- 1 Madero 
+	- 1 Lingote o 1 Piedra
+##### Atributos por material
+| Material  | Base | Bonos Innatos                                 |
+| --------- | ---- | --------------------------------------------- |
+| Laja      | 1d3  | N/A                                           |
+| Hierro    | 1d4  | +25% Rango                                    |
+| Acero     | 1+d4 | +5% Ímpetu                                    |
+| Dramio    | 2d4  | +5% Crit%                                     |
+| Obsidiana | 2d6  | Si impacta Crítico Natural, genera Sangrado 1 |
+
+##### Construcciones
+- Punta Estándar | Daño: Punzante | Bonos: N/A
+- Punta Bola | Daño: Contundente | Bonos: Sólo para Metales, Ignora 50% de la Guardia
+- Punta Media Luna | Daño: Cortante | Bonos: N/A
+- Punta Aguijón | Daño: Punzante | Bonos: Puede almacenar una dosis de veneno por 1 Día.
 #### Ballestas
 ##### Datos Generales
+- Tipo de Ataque/Daño
+	- Proyectil (Depende de la Munición): Tirada Estándar de PRE (Gasta Disparos)
+- Bonos Innatos: Cada 10 metros de Rango efectivo no utilizados se vuelven 1 punto de Daño adicional
+- Materiales:
+	- Cortos: 2 Maderos, 1 Lingote de Acero, 3 tiras de Cuero
+	- Largos: 4 Maderos, 2 Lingotes de Acero, 5 tiras de Cuero
 ##### Atributos por Material
+Cortos
+
+| Madera   | Categoría | Rango m      | CON% | Peso kg |
+| -------- | --------- | ------------ | ---- | ------- |
+| Olmo     | 1         | 20           | 45%  | 0.45    |
+| Boj      | 1         | 30           | 55%  | 0.45    |
+| Tejo     | 2         | 30 + 1/2 PRE | 75%  | 0.45    |
+| Abedul   | 3         | 50           | 65%  | 0.45    |
+| Sicomoro | 4         | 70           | 85%  | 0.45    |
+
+Largos
+
+| Madera   | Categoría | Rango m  | CON% | Peso kg |
+| -------- | --------- | -------- | ---- | ------- |
+| Olmo     | 1         | 30       | 45%  | 0.65    |
+| Boj      | 1         | 45       | 55%  | 0.65    |
+| Tejo     | 2         | 45 + PRE | 75%  | 0.65    |
+| Abedul   | 3         | 75       | 65%  | 0.65    |
+| Sicomoro | 4         | 105      | 85%  | 0.65    |
+
 ##### Habilidades Exclusivas
+- WIP
+
 ##### Mejoras Exclusivas
+- WIP
+#### Virotes
+##### Datos Generales
+- Materiales (Por 5 Virotes)
+	- 1 Madero 
+	- 1 Lingote o 1 Piedra
+##### Atributos por material
+| Material  | Base  | Bonos Innatos                                 |
+| --------- | ----- | --------------------------------------------- |
+| Laja      | 2d3   | N/A                                           |
+| Hierro    | 2d4   | +25% Rango                                    |
+| Acero     | 2+2d4 | +5% Ímpetu                                    |
+| Dramio    | 4d4   | +5% Crit%                                     |
+| Obsidiana | 4d6   | Si impacta Crítico Natural, genera Sangrado 1 |
+##### Construcciones
+- Punta Estándar | Daño: Punzante | Bonos: N/A
+- Punta Bola | Daño: Contundente | Bonos: Sólo para Metales, Ignora 50% de la Guardia
+- Punta Media Luna | Daño: Cortante | Bonos: N/A
+- Punta Aguijón | Daño: Punzante | Bonos: Puede almacenar una dosis de veneno por 1 Día.
+#### Armas Arrojadizas
+- Materiales (Por 3 unidades)
+	- Hachas: 1 Lingote y 1 Madero
+	- Dagas: 1 Lingote
+	- Bolos: 2 Lingotes
+- Bonos generales: Estas armas tienen un rango efectivo igual a 1 metro por Nivel de FUE del usuario. Se lanzan con una tirada Estándar de PRE y utilizan Ataques.
+##### Atributos
+Estas armas comparten el atributo de Base de sus contrapartes manuales (Hachas de 1 Mano, Cuchillas y Mazos de 1 Mano), la mitad del peso y la mitad de la CON%
 #### Habilidades Generales
 - Iniciativa: +1 Iniciativa al usar esta arma.
 	- Materiales: Lija de Forja, Sesión de Armería (1 Hora)
@@ -329,13 +405,54 @@ Largos
 - Crítico: Proporciona +5% adicional a tiradas de Crit% realizadas para Disparos de esta arma.
 	- Materiales: Lija de forja, Sesión de Armería (1 Hora)
 #### Mejoras Generales
-
+- WIP
 
 
 # Apotecaria
+## Funciones Básicas
+- Recolección: Con una Sesión de 1 Hora puede obtenerse 1+1d6 de hierbas y otros componentes naturales para Pociones o Venenos.
+- Búsqueda Específica: Con una Sesión de 1 Hora se puede obtener 1d3 de componentes naturales para Pociones o Venenos que el personaje conozca y estén disponibles en la región.
+- Soplado de vidrio básico: En un taller con forja, el personaje puede crear instrumentos de vidrio básicos y botellas para pociones y venenos.
+## Creación de Pociones
+El personaje puede concentrar en una poción una Carga de ingredientes activos igual a su Rango de Apotecaria +2.
 
+Cada 2 Rangos de Apotecaria permiten incluir Cargas de efectos distintos.
 # Alquimia
-
+## Funciones Básicas
+- Carpintería: Permite trabajar y dar forma a objetos sencillos de madera
+- Talabartería: Permite trabajar con piezas de Cuero para convertirlas en Tiras de Cuero y placas de Armadura.
+- Orfebrería: Permite trabajar con metales preciosos y joyas para fabricación de objetos sencillos.
+## Creación de Armas
+### Báculos
+#### Cayado Místico
+##### Datos Generales
+- Tipos de Ataque/Daño:
+	- Contundente: Tirada Estándar de DES
+- Bonos Innatos: Su daño se considera también como Místico (Puede impactar criaturas incorpóreas), si el usuario tiene Afinidad Mística, puede realizar los ataques de esta arma con una tirada de MEN para convertir el tipo de daño en su afinidad.
+- Materiales:
+	- 4 Maderos y 1 Pergamino Místico
+##### Atributos por Material
+| Madera   | Categoría | Base | CON% | Peso kg |
+| -------- | --------- | ---- | ---- | ------- |
+| Olmo     | 1         | 1d6  | 25%  | 0.20    |
+| Boj      | 1         | 2d4  | 35%  | 0.20    |
+| Tejo     | 2         | 3d4  | 55%  | 0.20    |
+| Abedul   | 3         | 3d6  | 45%  | 0.20    |
+| Sicomoro | 4         | 3d8  | 65%  | 0.20    |
+##### Habilidades Exclusivas
+- Reserva de Vínculo(Repetible): El arma cuenta con una reserva de 30 Vínculo por Categoría Material. Como Acción Libre, el usuario puede transferir el Vínculo del arma a su propia Reserva.
+	- Materiales: 1 Pergamino Místico, Sesión de Alquimia (1 Hora)
+- Aura Elemental: El daño del arma siempre cuenta como uno de los tipos de daño elemental.
+	- 10 Polvos de Gema Elemental, Sesión de Alquimia (2 Horas)
+- Escudo de Fe: Con una tirada exitosa de MEN, el usuario puede crear una Barrera Mística que mana del Báculo, permitiéndole usarlo como Escudo en Acciones Defensivas. La resistencia de esta barrera será igual a 1 por cada 3 Vínculo gastados.
+	- Materiales: 1 Lingote de Plata, Sesión de Alquimia (1 Hora)
+##### Mejoras Exclusivas
+- Reformación: El báculo toma forma de un tipo de Arma Manual, proveyéndole la capacidad de adquirir Habilidades y Mejoras exclusivas de este tipo de Arma.
+	- Materiales: Lija Adiamantada, Sesión de Alquimia (3 Horas)
+- Instrumento de Oración (Repetible): El arma puede contener 3 Rezos de Sub-Acción, estos Rezos pueden activarse como Acción Libre durante batalla. Al momento de guardar estos Rezos en el báculo se realiza la Tirada de MEN correspondiente y el gasto de Vínculo, permitiendo que la activación en batalla sea realizada sin impedimentos.
+	- Materiales: 1 Lingote de Plata, 1 Pergamino Místico, Sesión de Alquimia (3 Horas)
+- Pilar de Fe: Cuenta con los bonos de la Mejora de Armería "Bendita". Adicionalmente, con una tirada de MEN, el usuario puede disparar un proyectil de Energía Mística que hace una Base de daño igual a la del Arma + el Rango de MEN del usuario, el proyectil puede viajar una cantidad de metros igual al nivel de MEN.
+	- Materiales: 1 Lingote de Benedio Radiante, 5 Polvos de Diamante, Sesión de Alquimia (2 Horas)
 # Arsenal
 
 # Joyería
