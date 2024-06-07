@@ -55,13 +55,13 @@ Estos 365 días son repartidos en 52 semanas de 7 días, organizadas estas de 4 
 
 Los días de la semana son
 
--       Irdet
--       Siadet
--       Heldet
--       Vindet
--       Kiadet
--       Igdet
--       Kendet
+- Irdet
+- Siadet
+- Heldet
+- Vindet
+- Kiadet
+- Igdet
+- Kendet
 
 En un calendario donde todos los meses tienen exactamente 4 semanas, es de esperarse que por ejemplo, durante el año, todos los días primero del mes coincidan en Irdet; dada la existencia del día 365, que toma un espacio de día de la semana, pero no de una semana o mes en específico, esta ocurrencia de un patrón entre día del mes y día de la semana sigue una rotación anual, es decir: Si en el año 514 todos los días 1 del mes eran Irdet, después de pasar por el día 365 hacia el año 515, ya que el día 365 fue Irdet, durante este nuevo año el día 1 del mes será Siadet.
 
