@@ -1,4 +1,4 @@
-Bonos de atributos altos
+# Bonos de atributos altos
 
 Estos bonos se alcanzan al lograr los niveles 15, 20, 25 y 30 de un atributo (si el personaje llega a los niveles 35 y 40, puede tomar un bono adicional de un nivel a su elección).
 
@@ -309,3 +309,53 @@ o   2x1 en reducciones de fallos
 o   Una vez al día se puede aumentar la reserva de vínculo en 50% por una ronda (sub-acción)
 
 o   En lugar de perder sanidad permanente, el personaje puede optar por perder el doble de voluntad temporal.
+
+# Bonos iniciales por atributo favorecido
+
+Fuerza
+
+·         +.5 al multiplicador de carga en espalda
+
+·         +1/2 fuerza para todos los ataques
+
+Rapidez
+
+·         La iniciativa del personaje se tira con 1d10+1d4
+
+·         +1d10 reacción e ímpetu
+
+Mente
+
+·         +1 espacio de rezos
+
+·         +5 de vínculo por compra, y +2 por subida de nivel.
+
+Afinidad Mágica
+
+·         +1 espacio de hechizo
+
+·         +15 de magia por compra, +3 por subida de nivel
+
+Destreza
+
+·         Tu reacción e ímpetu se calculan por Destreza en lugar de rapidez
+
+·         Tu iniciativa se calculan por Destreza en lugar de rapidez
+
+Constitución
+
+·         +20 de vida por compra
+
+·         +10 de aguante por compra
+
+Precisión
+
+·         1 vez por ronda, puedes recargar como acción libre
+
+·         Una vez por batalla, el primer disparo puede dirigirse al punto general de impacto a elección.
+
+Carisma
+
+·         +5% suerte porcentual
+
+·         +20% de probabilidad de encontrar objetos raros.
