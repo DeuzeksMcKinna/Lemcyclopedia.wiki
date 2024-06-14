@@ -444,7 +444,7 @@ Cada 2 Rangos de Apotecaria permiten incluir Cargas de efectos distintos.
 	- Materiales: 1 Pergamino Místico, Sesión de Alquimia (1 Hora)
 - Aura Elemental: El daño del arma siempre cuenta como uno de los tipos de daño elemental.
 	- 10 Polvos de Gema Elemental, Sesión de Alquimia (2 Horas)
-- Escudo de Fe: Con una tirada exitosa de MEN, el usuario puede crear una Barrera Mística que mana del Báculo, permitiéndole usarlo como Escudo en Acciones Defensivas. La resistencia de esta barrera será igual a 1 por cada 3 Vínculo gastados.
+- Escudo de Fe: Con una tirada exitosa de MEN, el usuario puede crear una Barrera Mística que mana del Báculo, permitiéndole usarlo como Escudo en Acciones Defensivas. La resistencia de esta barrera será igual a 1 por cada 2 Vínculo gastados.
 	- Materiales: 1 Lingote de Plata, Sesión de Alquimia (1 Hora)
 ##### Mejoras Exclusivas
 - Reformación: El báculo toma forma de un tipo de Arma Manual, proveyéndole la capacidad de adquirir Habilidades y Mejoras exclusivas de este tipo de Arma.
@@ -453,6 +453,13 @@ Cada 2 Rangos de Apotecaria permiten incluir Cargas de efectos distintos.
 	- Materiales: 1 Lingote de Plata, 1 Pergamino Místico, Sesión de Alquimia (3 Horas)
 - Pilar de Fe: Cuenta con los bonos de la Mejora de Armería "Bendita". Adicionalmente, con una tirada de MEN, el usuario puede disparar un proyectil de Energía Mística que hace una Base de daño igual a la del Arma + el Rango de MEN del usuario, el proyectil puede viajar una cantidad de metros igual al nivel de MEN.
 	- Materiales: 1 Lingote de Benedio Radiante, 5 Polvos de Diamante, Sesión de Alquimia (2 Horas)
+#### Cetro Mágico
+##### Datos Generales
+- Tipos de Ataque/Daño:
+	- Contundente: Tirada Estándar de DES
+- Bonos Innatos: Su daño se considera también como Místico (Puede impactar criaturas incorpóreas), si el usuario tiene Afinidad Mística, puede realizar los ataques de esta arma con una tirada de MEN para convertir el tipo de daño en su afinidad.
+- Materiales:
+	- 2 Maderos y 1 Pergamino Místico
 # Arsenal
 
 # Joyería
