@@ -113,7 +113,7 @@ Representa la estamina y capacidad para realizar esfuerzos físicos
 - Recuperación de Aguante: Se tipifica como recuperaciones de aguante:
 	- En Batalla:
 		- Respiro: Gastando una Sub-Acción, el personaje puede recuperar 1 dado de Crecimiento de Aguante.
-		- Pausa: El personaje puede tomar una Acción Principal para recuperar puntos de Aguante iguala 1 dado de Crecimiento multiplicado por su Rango de CON.
+		- Pausa: El personaje puede tomar una Acción Principal para recuperar puntos de Aguante igual a 1 dado de Crecimiento multiplicado por su Rango de CON.
 	- Fuera de Batalla:
 		- Una hora de descanso permite recuperar Aguante igual al Nivel de CON
 		- Una hora de sueño permite recuperar Aguante igual a 3 x Nivel de CON
