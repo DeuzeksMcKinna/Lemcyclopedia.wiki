@@ -1,22 +1,22 @@
 
-Conceptos Generales
+# Conceptos Generales
 La apotecaria es el arte productiva que permite crear sustancias mezclando ingredientes, compuestos mágicos o místicos, y proceso de preparación para que dichas sustancias tengan efectos útiles, sea como pociones, venenos y otras variedades utilitarias.
 
-Pociones
+## Pociones
 Las Pociones son sustancias de Apotecaria que son, en su mayoría, preparadas para ser consumidas de forma oral, estas suelen tener efectos curativos o bonificadores, aunque algunas cuentan con efectos negativos secundarios.
 
-Venenos
+## Venenos
 Los venenos son sustancias de Apotecaria que suelen ser preparadas para administración por contacto sanguíneo, aunque algunos se presentan en forma de gases o en forma potable. Estas sustancias suelen generar daños a los marcadores, o provocar penalizaciones.
 
-Saturación
+## Saturación
 El proceso de creación de sustancias de Apotecaria concentra en 500 ml (5 Viales) las propiedades de los ingredientes utilizados.
 El usuario de Apotecaria puede infusionar en este producto final una Saturación de hasta 2 + 1 x Rango de Apotecaria.
 Los ingredientes imparten (a menos que especifiquen lo contrario) una Saturación igual a su Categoría.
 Los usuarios Maestros de Apotecaria pueden Concentrar la sustancia resultante con una Sesión Adicional, resultando en 100 ml de sustancia con una Saturación final de 5 veces la Saturación de los materiales.
 
 Regla Opcional: Una persona puede consumir un máximo de Saturación en Pociones igual a su Nivel de Constitución al día. A partir de este punto, cada 2 Saturaciones adicionales que consuman generan un penalizador de -1 en Constitución.
-Lista de Materiales
-Categoría 1
+# Lista de Materiales
+## Categoría 1
 Aristea | Vida / Efecto | Hortaliza de grandes hojas verdes con venas rojizas.
 Efecto Base: 4+1d4 Curación de Vida
 Efecto Concentrado: 12+1d12 Curación de Vida
