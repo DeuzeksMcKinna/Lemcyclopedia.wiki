@@ -61,3 +61,5 @@ Los usuarios Maestros de Apotecaria pueden Concentrar la sustancia resultante co
 	- Efecto Base: +1 Daño de Magia por Nivel de MAG del objetivo
 	- Efecto Concentrado: Anula las Curaciones de Magia por 1d3 Rondas
 - Zapoa | Veneno Aguante / Efecto | 
+
+[[Habilidades Productivas]]
